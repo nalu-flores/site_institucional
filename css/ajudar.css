@@ -1,0 +1,38 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+.nav-links {
+  display: flex;
+  justify-content: flex-end;
+  align-items: end;
+  text-align: center;
+  gap: 20px;
+  list-style: none;
+  margin: 25px;
+  padding: 0px;
+  font-size: 15px;
+}
+.navbar {
+  background-color: #ffffff;
+  padding: 0px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;}
+
+.logo img {
+    height: 80px;       /* Ajuste este valor conforme necessário */
+    width: auto;        /* Mantém a proporção da imagem */
+    padding: 7px;
+    display: block;     /* Remove espaços extras abaixo da imagem */
+    object-fit: contain; /* Garante que a logo caiba no espaço sem cortes */
+    border-radius: 100%; /* Torna a imagem circular */
+}
+
+.namepage {
+    color: #52b7c7;
+    font-size: 15px;
+    font-weight: bold;
+    margin-right: 600px;
+}

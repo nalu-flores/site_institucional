@@ -1,0 +1,95 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+main {
+  flex-grow: 1; /* Faz o conteúdo principal ocupar o espaço restante */
+  
+h1{
+    text-align: center;
+    color: #52b7c7;
+    font-size: 36px;
+}
+}
+.nav-links {
+  display: flex;
+  justify-content: flex-end;
+  align-items: end;
+  text-align: center;
+  gap: 20px;
+  list-style: none;
+  margin: 25px;
+  padding: 0px;
+  font-size: 15px;
+}
+.navbar {
+  background-color: #ffffff;
+  padding: 0px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;}
+
+.logo img {
+    height: 80px;       /* Ajuste este valor conforme necessário */
+    width: auto;        /* Mantém a proporção da imagem */
+    padding: 7px;
+    display: block;     /* Remove espaços extras abaixo da imagem */
+    object-fit: contain; /* Garante que a logo caiba no espaço sem cortes */
+    border-radius: 100%; /* Torna a imagem circular */
+}
+
+.namepage {
+    color: #52b7c7;
+    font-size: 15px;
+    font-weight: bold;
+    margin-right: 600px;
+}
+
+.footer {
+    background-color: #52b7c7;
+    color: white;
+    text-align: center;
+    padding: 0px;
+    margin: 0px;
+    display: flex;
+    bottom: 0;
+    justify-content: center;
+    position: fixed;
+    width: 100%;
+} 
+.container_cards{
+    display: flex; /* Ativa o Flexbox */
+    justify-content: space-between; /* Distribui o espaço entre os cards */
+    gap: 20px;
+    padding: 20px;
+    
+   img {
+    width: 350px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 30px;
+}     
+}
+
+.card1, .card2, .card3 {
+    flex: 1; /* Cada card ocupa o mesmo espaço */
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 30px;
+    box-shadow: 0 2px 4px rgba(136, 133, 133, 0.1);
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+    button {
+        background-color: #52b7c7;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: background-color 0.3s ease;
+    }
+}
